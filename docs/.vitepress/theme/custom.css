@@ -1,0 +1,43 @@
+:root {
+  --vp-c-brand-1: #9a6b24;
+  --vp-c-brand-2: #b57f2d;
+  --vp-c-brand-3: #7f571b;
+  --vp-c-brand-soft: rgba(154, 107, 36, 0.12);
+
+  --vp-home-hero-name-color: #141414;
+  --vp-home-hero-image-background-image: radial-gradient(
+    circle at center,
+    rgba(154, 107, 36, 0.14) 0%,
+    rgba(154, 107, 36, 0) 70%
+  );
+  --vp-home-hero-image-filter: blur(36px);
+}
+
+.dark {
+  --vp-c-brand-1: #d6a452;
+  --vp-c-brand-2: #e2b870;
+  --vp-c-brand-3: #b88738;
+  --vp-c-brand-soft: rgba(214, 164, 82, 0.14);
+
+  --vp-home-hero-name-color: #f5f5f4;
+  --vp-home-hero-image-background-image: radial-gradient(
+    circle at center,
+    rgba(214, 164, 82, 0.16) 0%,
+    rgba(214, 164, 82, 0) 70%
+  );
+}
+
+.VPHero .image-src {
+  max-width: 192px;
+  max-height: 192px;
+  border-radius: 28px;
+}
+
+.VPNavBarTitle .logo {
+  border-radius: 6px;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
